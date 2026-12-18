@@ -12,11 +12,11 @@ The purpose of this project is to apply the C programming concepts learned throu
 
 | Information | Details |
 |---|---|
-| Student Name | |
-| Student ID | |
-| Section | |
-| GitHub Username | |
-| Project Title | |
+| Student Name | Liza Akther |
+| Student ID | 0112620522 |
+| Section | F |
+| GitHub Username | lizaa-tech |
+| Project Title | Inventory Management |
 
 ---
 
