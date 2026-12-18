@@ -1,0 +1,17 @@
+#include <stdio.h>
+int swap(int a,int b);
+int main() { 
+    int a,b;
+    printf("A and B: ");
+    scanf("%d %d",&a,&b);
+    swap(a,b);
+
+    return 0;
+}
+int swap(int a,int b)
+{
+    int temp=a;
+    a=b;
+    b=temp;
+    printf("Value in function: %d %d\n",a,b);
+}
