@@ -1,0 +1,24 @@
+#include <stdio.h>
+int factorial(int n);
+int main() {
+    int n,fact=1;
+    printf("Enter N: ");
+    scanf("%d",&n);
+    factorial(n);
+
+    return 0;
+}
+int factorial(int n)
+{
+    int fact=1;
+    if (n<0)
+    {
+        printf("Negative\n");
+    } else{ 
+    for(int i=1;i<=n;i++)
+    {
+        fact=fact*i;
+    }
+    printf("%d",fact);
+}
+}
