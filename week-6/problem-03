@@ -1,0 +1,27 @@
+#include <stdio.h>
+#include <string.h>
+int main() {
+     char str[1000];
+     fgets(str,sizeof(str),stdin);
+     int len=strlen(str);
+     if(len>0 && str[len-1]=='\n')
+     {
+        str[len-1]='\0';
+        len--;
+     }
+     int end=len-1;
+     for(int i=len-1;i>=0;i--)
+     { if(str[i]==' ' || i==0)
+     {
+        int start=(i==0) ? 0:i+1;
+        for(int j=start; j<=end;j++){
+            printf("%c",str[j]);
+        }
+        if(i!=0)
+        {
+            printf(" ");
+        }
+        end=i-1;
+     }
+}
+}
