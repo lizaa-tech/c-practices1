@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int main() {
+    char str[100];
+    gets(str);
+    int i,j;
+    for(i=0;str[i]!='\0';i++)
+    {
+        if(str[i]=='\n'){
+            break;
+        }
+        for(j=0;j<i;j++){
+            if(str[i]==str[j]){
+                break;
+            }
+        }
+        if(j==i){
+            printf("%c",str[i]);
+        }
+    }
+}
