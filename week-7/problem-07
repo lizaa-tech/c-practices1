@@ -1,0 +1,34 @@
+#include <stdio.h>
+
+int main() {
+    char str[100],maxchar='\0';
+    int i,j,count,maxcount=0;
+    gets(str);
+    for(i=0;str[i]!='\0';i++)
+    {
+        if(str[i]>='A' && str[i]<='Z')
+        {
+            str[i]=str[i]+32;
+        }
+    }
+    for(i=0;str[i]!='\0';i++)
+    {
+        if(str[i]==' ' || str[i]=='\n')
+        {
+            continue;
+        }
+        count=0;
+        for(j=0;str[j]!='\0';j++)
+        {
+            if(str[i]==str[j])
+            {
+                count++;
+            }
+        }
+        if(count>=maxcount){
+            maxcount=count;
+            maxchar=str[i];
+        }
+    }
+    printf("%c (or %c)",maxchar-32,maxchar);
+}
