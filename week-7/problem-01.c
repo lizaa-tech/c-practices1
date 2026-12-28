@@ -1,7 +1,12 @@
 #include <stdio.h>
 
 int main() {
-    printf("Hello World! If it works, don't touch it.");
-
-    return 0;
+    char str[100];
+    int i,count=0;
+    gets(str);
+    for(i=0;str[i]!='\0';i++)
+    {
+        count++;
+    }
+    printf("%d",count);
 }
